@@ -1,0 +1,201 @@
+Customer_ID,Cliente_Nombre,DNI_Cliente,Tipo_Plan,Segmento,Region
+CUST-1001,Lira e Hijos,29318389,Prepago,B2B,Lima
+CUST-1002,María Teresa José Eduardo Caldera,22923075,Prepago,B2C,Trujillo
+CUST-1003,Rufino Samaniego,78998453,Prepago,B2C,Trujillo
+CUST-1004,Sr(a). Noelia Preciado,83414936,Prepago,B2C,Lima
+CUST-1005,Trujillo-Puente S.C. E.I.R.L.,60446845,Postpago,B2B,Lima
+CUST-1006,Ana Luisa Bernabé Castellanos,76568938,Postpago,B2C,Piura
+CUST-1007,Cristian Caldera,78004903,Prepago,B2C,Trujillo
+CUST-1008,Nelly Miguel Ángel Cazares,16565896,Postpago,B2C,Lima
+CUST-1009,"Zambrano, Santillán y Jurado S.R.L.",20340795,Postpago,B2B,Cusco
+CUST-1010,Dr. José Manuél Barela,97776718,Postpago,B2C,Lima
+CUST-1011,Ricardo Ballesteros Escobar,96858257,Prepago,B2C,Lima
+CUST-1012,Daniel Lucio Laureano,68893296,Postpago,B2C,Lima
+CUST-1013,Solorio-Candelaria Group,45987402,Prepago,B2B,Piura
+CUST-1014,Sr(a). Barbara Reyna,19442366,Postpago,B2C,Lima
+CUST-1015,Isabel Óliver Quiñones de la Crúz,58529363,Prepago,B2C,Lima
+CUST-1016,Ariadna Indira Arteaga,90780455,Postpago,B2C,Lima
+CUST-1017,Mtro. José Carlos Escamilla,99228424,Postpago,B2C,Trujillo
+CUST-1018,Sr(a). Pedro Carrera,81831823,Prepago,B2C,Arequipa
+CUST-1019,"Club Nájera, Puente y Arguello E.I.R.L.",26916008,Postpago,B2B,Cusco
+CUST-1020,Linda Zarate,55317411,Postpago,B2C,Piura
+CUST-1021,Jorge Cavazos Briseño,71234757,Prepago,B2C,Cusco
+CUST-1022,Renato Homero Cardona,14484089,Postpago,B2C,Piura
+CUST-1023,Lic. Margarita Villagómez,64312582,Postpago,B2C,Trujillo
+CUST-1024,Concepción Acevedo Caraballo,44939659,Prepago,B2C,Cusco
+CUST-1025,Carmen Alfaro Miranda,56573141,Postpago,B2C,Lima
+CUST-1026,Tejada-Samaniego,16858176,Postpago,B2B,Cusco
+CUST-1027,María Eugenia Jacinto Olmos Brito,35204021,Postpago,B2C,Cusco
+CUST-1028,Aurelio Fonseca Palacios,62230938,Postpago,B2C,Lima
+CUST-1029,René Karina Hurtado,22883267,Postpago,B2C,Lima
+CUST-1030,Ing. Lucas Menchaca,78563363,Postpago,B2C,Trujillo
+CUST-1031,Javier Ávila,27440722,Prepago,B2C,Piura
+CUST-1032,Industrias Domínguez-Escobedo S.A.C.,26712403,Prepago,B2B,Lima
+CUST-1033,Yolanda González Macías,11977998,Postpago,B2C,Lima
+CUST-1034,Jaime Elena Gálvez,45049418,Postpago,B2C,Arequipa
+CUST-1035,"Ordóñez, Garza y Ballesteros S.A.C.",15885388,Postpago,B2B,Lima
+CUST-1036,Mónica Ballesteros,46679232,Postpago,B2C,Arequipa
+CUST-1037,Aldonza Alva Trejo,52949278,Postpago,B2C,Lima
+CUST-1038,Ing. Nadia Santiago,95949542,Postpago,B2C,Lima
+CUST-1039,Ricardo Montaño Irizarry,50134736,Prepago,B2C,Cusco
+CUST-1040,Catalina Marisol Ornelas,83619820,Prepago,B2C,Piura
+CUST-1041,Felix Abraham Cardona,68201706,Postpago,B2C,Lima
+CUST-1042,Carlota Raúl Pelayo,95795899,Postpago,B2C,Trujillo
+CUST-1043,Club Pizarro y Caraballo E.I.R.L.,97586311,Postpago,B2B,Lima
+CUST-1044,Escobar S.C.,79335422,Postpago,B2B,Lima
+CUST-1045,Isaac Marroquín Ibarra,72016726,Prepago,B2C,Lima
+CUST-1046,Dr. Paola Velásquez,69435879,Prepago,B2C,Arequipa
+CUST-1047,Laboratorios Guerra-Feliciano S.R.L.,58966164,Postpago,B2B,Piura
+CUST-1048,Alvaro Aurora Jasso,70060732,Prepago,B2C,Lima
+CUST-1049,Georgina Benavides,41759850,Prepago,B2C,Lima
+CUST-1050,Ivonne Collado,68321613,Postpago,B2C,Piura
+CUST-1051,Esparta Adalberto Franco Roldán,95556506,Postpago,B2C,Cusco
+CUST-1052,Gonzalo Rebeca Quiroz,27562501,Postpago,B2C,Lima
+CUST-1053,"Laboratorios Rosales, Quiroz y Manzanares",89010605,Postpago,B2B,Lima
+CUST-1054,Lic. Paulina Porras,81244960,Postpago,B2C,Cusco
+CUST-1055,Norma Velasco,24225367,Prepago,B2C,Lima
+CUST-1056,Ernesto Corrales Zelaya,51384865,Prepago,B2C,Lima
+CUST-1057,Verónica Cardenas Bueno,79517143,Prepago,B2C,Lima
+CUST-1058,Elena Elvia Sevilla,94767804,Prepago,B2C,Trujillo
+CUST-1059,Francisco de la O Ruelas,24301886,Postpago,B2C,Trujillo
+CUST-1060,Lourdes Luevano,20235911,Prepago,B2C,Lima
+CUST-1061,Jacobo Reynoso Quintero,70132946,Postpago,B2C,Trujillo
+CUST-1062,Modesto Clara Carrero Medina,74353550,Postpago,B2C,Cusco
+CUST-1063,Isabela José Campos Ontiveros,21046549,Prepago,B2C,Lima
+CUST-1064,Mena y Marín y Asociados,53147116,Postpago,B2B,Lima
+CUST-1065,Eva Marisol Echeverría,53640971,Postpago,B2C,Arequipa
+CUST-1066,Madera-Puente S.A. E.I.R.L.,39397957,Postpago,B2B,Cusco
+CUST-1067,Mtro. Olivia Arriaga,42828271,Postpago,B2C,Piura
+CUST-1068,Corporacin Cedillo-Cortés S.R.L.,13545169,Postpago,B2B,Trujillo
+CUST-1069,Clara Diego Villalobos,98203973,Postpago,B2C,Lima
+CUST-1070,Dr. Francisca Sanabria,35002801,Postpago,B2C,Trujillo
+CUST-1071,Olga Escamilla,86949943,Prepago,B2C,Cusco
+CUST-1072,Bernabé Noelia Naranjo Cepeda,64537724,Prepago,B2C,Arequipa
+CUST-1073,Marco Antonio Manzanares Sánchez,37376386,Prepago,B2C,Arequipa
+CUST-1074,Barbara Cristian Vásquez Sisneros,75081193,Postpago,B2C,Arequipa
+CUST-1075,Amelia Ocampo,69105972,Postpago,B2C,Cusco
+CUST-1076,Rico y Valenzuela S.C.,20134364,Prepago,B2B,Lima
+CUST-1077,Aguirre-Ruiz S.R.L.,97954594,Prepago,B2B,Lima
+CUST-1078,Araceli Loera,11480932,Postpago,B2C,Lima
+CUST-1079,Flórez-Ramos E.I.R.L.,80193751,Postpago,B2B,Trujillo
+CUST-1080,Zeferino Tórrez Polanco,15104334,Postpago,B2C,Lima
+CUST-1081,Concepción Escamilla,84900134,Prepago,B2C,Piura
+CUST-1082,Abraham Armando Jaimes Menéndez,57950674,Prepago,B2C,Lima
+CUST-1083,Augusto Valadez Medina,82882402,Postpago,B2C,Arequipa
+CUST-1084,Agustín Soledad Moya,13853269,Postpago,B2C,Lima
+CUST-1085,Irma Carlos Pedroza,43916846,Prepago,B2C,Lima
+CUST-1086,Ana María Alba,14347928,Postpago,B2C,Cusco
+CUST-1087,Estefanía Cano Fernández,46386476,Prepago,B2C,Lima
+CUST-1088,Grupo Arias y Osorio,82789315,Postpago,B2B,Arequipa
+CUST-1089,Blanca Camacho Maestas,70205469,Prepago,B2C,Cusco
+CUST-1090,Angélica Sánchez Garrido,77543698,Postpago,B2C,Cusco
+CUST-1091,Germán Leonel Zúñiga Escamilla,68109105,Prepago,B2C,Lima
+CUST-1092,Socorro Inés Salazar,45770228,Prepago,B2C,Arequipa
+CUST-1093,Lic. Soledad Palomo,52252693,Prepago,B2C,Lima
+CUST-1094,María Luisa José Emilio Villanueva Figueroa,92990856,Prepago,B2C,Piura
+CUST-1095,Marco Antonio Rubio,44583417,Prepago,B2C,Piura
+CUST-1096,Octavio Correa Quiñónez,14735815,Postpago,B2C,Trujillo
+CUST-1097,Véliz S.A. S.R.L.,93733467,Prepago,B2B,Lima
+CUST-1098,Antonio Quiroz Bernal,69073070,Prepago,B2C,Trujillo
+CUST-1099,Bernardo Casillas,94966079,Postpago,B2C,Trujillo
+CUST-1100,Sonia Heredia Sandoval,11215944,Postpago,B2C,Lima
+CUST-1101,Lic. Esther Salgado,27499159,Postpago,B2C,Arequipa
+CUST-1102,Fabiola Marroquín Navarrete,44332121,Postpago,B2C,Trujillo
+CUST-1103,Ornelas-Briseño,45724717,Prepago,B2B,Lima
+CUST-1104,Adalberto Octavio Zamudio,77342437,Postpago,B2C,Cusco
+CUST-1105,Carrera-Preciado Group,28166191,Prepago,B2B,Piura
+CUST-1106,Barela S.A. S.R.L.,20826253,Prepago,B2B,Trujillo
+CUST-1107,Porfirio Vaca Posada,30673187,Postpago,B2C,Arequipa
+CUST-1108,Sr(a). Jonás Véliz,46465125,Postpago,B2C,Lima
+CUST-1109,José Luis Guillermina Pizarro Tórrez,71396599,Prepago,B2C,Lima
+CUST-1110,Marcela Bueno Anaya,87901917,Postpago,B2C,Lima
+CUST-1111,Sr(a). Ana María Almonte,34636736,Prepago,B2C,Lima
+CUST-1112,Genaro Hernádez,69673450,Postpago,B2C,Lima
+CUST-1113,Mtro. Aldonza Moya,80352510,Postpago,B2C,Lima
+CUST-1114,Homero Apodaca,88801537,Prepago,B2C,Cusco
+CUST-1115,Trinidad Otero Madrid,42045212,Prepago,B2C,Lima
+CUST-1116,Humberto Ariadna Morales Armendáriz,48564982,Prepago,B2C,Cusco
+CUST-1117,Patricia Carlota Peña,54011178,Postpago,B2C,Lima
+CUST-1118,Murillo-Vargas S.C.,38324894,Prepago,B2B,Lima
+CUST-1119,Blanca Miguel Ángel Munguía Santacruz,15184315,Prepago,B2C,Cusco
+CUST-1120,Despacho Rael-Pineda E.I.R.L.,41938274,Postpago,B2B,Cusco
+CUST-1121,Mauro Delgadillo,86465052,Prepago,B2C,Piura
+CUST-1122,Laboratorios Zamudio y Jáquez E.I.R.L.,47026058,Postpago,B2B,Arequipa
+CUST-1123,Miguel Ángel Socorro Palomo Canales,53855161,Prepago,B2C,Trujillo
+CUST-1124,Inés Graciela Cardenas Sauceda,96506065,Prepago,B2C,Trujillo
+CUST-1125,Lic. Pedro Rosario,22404598,Prepago,B2C,Cusco
+CUST-1126,Virginia Judith Padrón Aranda,57266343,Prepago,B2C,Arequipa
+CUST-1127,Susana Alcaraz de la O,96857710,Postpago,B2C,Lima
+CUST-1128,Elias Jerónimo Maya Correa,36440392,Prepago,B2C,Arequipa
+CUST-1129,Ing. Nelly Quiñónez,31975692,Postpago,B2C,Cusco
+CUST-1130,Ricardo Aguilar,32042167,Postpago,B2C,Arequipa
+CUST-1131,Tania Felix Valadez Marroquín,84416682,Prepago,B2C,Arequipa
+CUST-1132,"Industrias Aguirre, Vallejo y Sánchez E.I.R.Ltda.",83311816,Postpago,B2B,Lima
+CUST-1133,Anel Homero Cedillo,16142076,Prepago,B2C,Lima
+CUST-1134,María Cristina Miramontes Herrera,47891880,Prepago,B2C,Lima
+CUST-1135,Vanesa Estela Anaya,54331830,Postpago,B2C,Lima
+CUST-1136,Gabriela Irizarry de León,83867948,Prepago,B2C,Piura
+CUST-1137,Lic. Mónica Arredondo,91629136,Prepago,B2C,Lima
+CUST-1138,Aurelio Juana Luna,48299131,Prepago,B2C,Trujillo
+CUST-1139,Ing. Celia Soto,72101591,Prepago,B2C,Arequipa
+CUST-1140,Ángela José Emilio Ramos Murillo,85915073,Postpago,B2C,Trujillo
+CUST-1141,Yolanda Rosales Villareal,10234704,Postpago,B2C,Trujillo
+CUST-1142,Blanca Corrales Cavazos,31882347,Postpago,B2C,Lima
+CUST-1143,Linda Linares,71173259,Postpago,B2C,Lima
+CUST-1144,Georgina Anel Ortega Cornejo,80329856,Postpago,B2C,Lima
+CUST-1145,Rosario Villanueva,44746037,Postpago,B2C,Cusco
+CUST-1146,Mascareñas-Vera A.C.,45491095,Prepago,B2B,Lima
+CUST-1147,Proyectos Guevara-Elizondo S.R.L.,19694151,Postpago,B2B,Lima
+CUST-1148,Aurelio Patricio Rael Alcántar,21379860,Postpago,B2C,Lima
+CUST-1149,"Mesa, Lucio y Soria",65398155,Postpago,B2B,Cusco
+CUST-1150,Grupo Farías-Porras Group,91997059,Prepago,B2B,Lima
+CUST-1151,Ing. Nicolás Ocampo,55080690,Postpago,B2C,Lima
+CUST-1152,Estela Sonia Griego Matos,12894663,Postpago,B2C,Piura
+CUST-1153,Micaela Armando Loera,38597061,Prepago,B2C,Lima
+CUST-1154,Camila Mauricio Menchaca Castellanos,91621740,Prepago,B2C,Lima
+CUST-1155,Alfredo Angulo,70537530,Prepago,B2C,Arequipa
+CUST-1156,Itzel Eric Leyva Alarcón,24018837,Postpago,B2C,Arequipa
+CUST-1157,Rocío Arellano,36280321,Prepago,B2C,Arequipa
+CUST-1158,Baeza-Aparicio S.C. Group,87878480,Prepago,B2B,Lima
+CUST-1159,"Castellanos, Granados y Ceja E.I.R.L.",60786275,Postpago,B2B,Trujillo
+CUST-1160,Rebeca Ponce Montero,59562755,Postpago,B2C,Piura
+CUST-1161,Olivia Guzmán Casares,26416433,Prepago,B2C,Lima
+CUST-1162,Alicia María Cristina Caldera Gaytán,58234633,Postpago,B2C,Piura
+CUST-1163,Mercedes Sofía Pérez Uribe,27813474,Prepago,B2C,Trujillo
+CUST-1164,Víctor José Luis Caballero Puga,72118792,Postpago,B2C,Lima
+CUST-1165,Fabiola Jesús Peralta Rodarte,11443063,Prepago,B2C,Lima
+CUST-1166,Sr(a). Vicente Arreola,38349679,Prepago,B2C,Lima
+CUST-1167,Barbara Juan Carlos Lozada,77354072,Postpago,B2C,Arequipa
+CUST-1168,Luis Manuel María Eugenia Dávila,24630243,Prepago,B2C,Piura
+CUST-1169,Ing. Asunción Montoya,19531270,Prepago,B2C,Piura
+CUST-1170,Aldonza María Elena Guardado,57250158,Prepago,B2C,Arequipa
+CUST-1171,Perla Mena Palacios,91418657,Postpago,B2C,Piura
+CUST-1172,de la Rosa-Roque S.C. E.I.R.Ltda.,44736063,Prepago,B2B,Piura
+CUST-1173,Mayte Patricio Ayala,95967493,Prepago,B2C,Lima
+CUST-1174,María Elena Armenta Pedraza,98027552,Postpago,B2C,Trujillo
+CUST-1175,Wendolin Leyva Valdivia,89168297,Postpago,B2C,Lima
+CUST-1176,Jimínez y Chávez y Asociados S.R.L.,94295151,Postpago,B2B,Lima
+CUST-1177,Esperanza Florencia Olivera Urbina,56784701,Prepago,B2C,Cusco
+CUST-1178,Ing. Jorge Luis Tamez,19781621,Postpago,B2C,Cusco
+CUST-1179,Lic. Benito Miranda,62884280,Postpago,B2C,Piura
+CUST-1180,Jorge Timoteo Cedillo Nieves,32837503,Prepago,B2C,Piura
+CUST-1181,Quintanilla y Santillán S. R.L. de C.V. S.R.L.,86035370,Postpago,B2B,Piura
+CUST-1182,Raúl Crespo Amaya,47486664,Postpago,B2C,Piura
+CUST-1183,Lic. Abel Alvarado,34990419,Postpago,B2C,Piura
+CUST-1184,Mtro. Blanca Curiel,81740468,Prepago,B2C,Trujillo
+CUST-1185,Sr(a). José Manuél Gálvez,49042127,Postpago,B2C,Lima
+CUST-1186,María Eugenia Sanches,78856636,Postpago,B2C,Trujillo
+CUST-1187,Cornelio Silvano Quiñónez,10939000,Postpago,B2C,Trujillo
+CUST-1188,Dr. Aurora del Valle,68946732,Postpago,B2C,Lima
+CUST-1189,Industrias Huerta y Burgos E.I.R.L.,93297751,Postpago,B2B,Piura
+CUST-1190,Diana Mares Jaime,13629817,Postpago,B2C,Arequipa
+CUST-1191,Marín y Sevilla A.C. S.A.C.,50687312,Prepago,B2B,Lima
+CUST-1192,José Eduardo Apodaca,43226626,Prepago,B2C,Cusco
+CUST-1193,Angélica Carlota Abreu Lugo,31840017,Postpago,B2C,Lima
+CUST-1194,Vigil-Gastélum,47056490,Prepago,B2B,Cusco
+CUST-1195,Rodolfo Adriana Leiva Paz,47051426,Prepago,B2C,Trujillo
+CUST-1196,Alta  Gracia Carlos Gálvez,50000197,Postpago,B2C,Lima
+CUST-1197,Samuel Santiago Reséndez Estévez,57397956,Postpago,B2C,Lima
+CUST-1198,Mtro. Israel Arias,56237972,Postpago,B2C,Arequipa
+CUST-1199,Arcelia Miguel Ángel Alonzo Guzmán,14253648,Prepago,B2C,Lima
+CUST-1200,Santiago Ernesto Leal Osorio,55745437,Postpago,B2C,Piura

@@ -1,0 +1,51 @@
+Cod_Emp,Nombre_Apellidos,Email_Corporativo,Fecha_Ingreso,Fecha_Baja,Departamento_Sede,Sueldo_Base,Estado_Contrato
+EMP-001,Alberto Laureano Guevara,aguevara@gmail.com,2021-11-24,,Ventas-Lima_Norte,4753,Activo
+EMP-002,Benjamín Zoé Trejo,btrejo@gmail.com,2020-09-27,,TI-Lima_Sur,3643,Activo
+EMP-003,Lic. Alonso Anguiano,languiano@gmail.com,2020-10-18,,Ventas-Lima_Norte,7337,Activo
+EMP-004,Eugenia Natalia Zarate,ezarate@gmail.com,2020-03-23,,Legal-Lima_Norte,2744,Activo
+EMP-005,Dr. Violeta Trejo,dtrejo@gmail.com,2023-07-27,,Ventas-Lima_Sur,4405,Activo
+EMP-006,Marisol Rolando Ledesma,mledesma@gmail.com,2020-01-21,,Finanzas-Lima_Norte,7097,Activo
+EMP-007,Luisa Jacinto Ledesma,lledesma@gmail.com,2021-04-28,,TI-Arequipa,4305,Activo
+EMP-008,Iván Benjamín Caballero,icaballero@gmail.com,2023-03-26,,Legal-Trujillo,2553,Activo
+EMP-009,Jorge Montañez Zayas,jzayas@gmail.com,2022-04-01,,TI-Arequipa,5287,Activo
+EMP-010,María Luisa Terán Castellanos,mcastellanos@gmail.com,2023-03-22,,Atención al Cliente-Lima_Sur,4263,Activo
+EMP-011,Pedro Lozada Nájera,pnájera@gmail.com,2024-11-28,,Atención al Cliente-Lima_Norte,3259,Activo
+EMP-012,Ángela Amalia Gil,ágil@gmail.com,2022-06-18,,Legal-Lima_Norte,5440,Activo
+EMP-013,Eugenia Campos Olivares,eolivares@gmail.com,2022-05-13,,Atención al Cliente-Trujillo,2855,Activo
+EMP-014,Teresa Nava,tnava@gmail.com,2021-05-20,,Legal-Lima_Norte,5600,Activo
+EMP-015,Joaquín Enrique Jaramillo Becerra,jbecerra@gmail.com,2025-03-07,,Ventas-Trujillo,7649,Activo
+EMP-016,Oswaldo Felipe Dávila,odávila@gmail.com,2023-12-07,,Finanzas-Trujillo,7229,Activo
+EMP-017,Genaro Valdés,gvaldés@gmail.com,2021-11-13,,TI-Lima_Norte,2875,Activo
+EMP-018,Anabel Estela Aparicio Mata,amata@gmail.com,2023-05-31,,TI-Trujillo,3153,Activo
+EMP-019,Andrés Eric Valverde Mascareñas,amascareñas@gmail.com,2021-10-22,,TI-Lima_Norte,5613,Activo
+EMP-020,Leonardo Reynoso,lreynoso@gmail.com,2021-03-19,,Atención al Cliente-Arequipa,7707,Activo
+EMP-021,Clara Fernando Valentín Tijerina,ctijerina@gmail.com,2022-03-27,,Atención al Cliente-Lima_Sur,5532,Activo
+EMP-022,Lic. Rodolfo Ozuna,lozuna@gmail.com,2023-01-29,,Atención al Cliente-Lima_Sur,7990,Activo
+EMP-023,Citlali Nancy Salcido,csalcido@gmail.com,2020-10-09,,Atención al Cliente-Lima_Norte,7490,Activo
+EMP-024,Blanca Corral Crespo,bcrespo@gmail.com,2025-10-15,,TI-Lima_Sur,3838,Activo
+EMP-025,Rubén Barela,rbarela@gmail.com,2023-04-10,,Legal-Arequipa,4711,Activo
+EMP-026,Rubén Rocha,rrocha@gmail.com,2024-07-01,,Finanzas-Lima_Sur,8108,Activo
+EMP-027,Perla Adalberto Carrero Terán,pterán@gmail.com,2022-04-08,,Atención al Cliente-Lima_Norte,4376,Activo
+EMP-028,Bruno Guadalupe Puga Cotto,bcotto@gmail.com,2023-11-10,,Ventas-Trujillo,5786,Activo
+EMP-029,Frida Sanches Domínguez,fdomínguez@gmail.com,2024-04-26,,Atención al Cliente-Lima_Norte,4228,Activo
+EMP-030,Socorro Lugo Sarabia,ssarabia@gmail.com,2025-03-07,,Finanzas-Trujillo,4241,Activo
+EMP-031,Cristian José Luis Cuellar,ccuellar@gmail.com,2024-08-02,2026-01-05,Legal-Arequipa,7766,Cesado
+EMP-032,Sr(a). Rufino Mejía,smejía@gmail.com,2024-02-27,2026-01-08,Legal-Lima_Sur,4669,Cesado
+EMP-033,Bruno Naranjo Maldonado,bmaldonado@gmail.com,2022-01-13,2026-01-12,TI-Lima_Sur,7098,Cesado
+EMP-034,Fabiola Valverde Berríos,fberríos@gmail.com,2020-09-23,2026-01-15,Finanzas-Trujillo,7288,Cesado
+EMP-035,Ángela Tejada,átejada@gmail.com,2021-01-25,2026-01-19,Legal-Arequipa,5465,Cesado
+EMP-036,Victoria Martín Ulloa,vulloa@gmail.com,2021-05-28,2026-01-22,TI-Lima_Sur,6674,Cesado
+EMP-037,Óliver Samuel Piña Galarza,ógalarza@gmail.com,2024-08-02,2026-01-25,Legal-Lima_Norte,2885,Cesado
+EMP-038,Hugo Leonor Niño,hniño@gmail.com,2023-09-23,2026-01-27,Ventas-Lima_Sur,7640,Cesado
+EMP-039,Lic. Carla Gutiérrez,lgutiérrez@gmail.com,2021-11-29,2026-01-29,TI-Arequipa,7385,Cesado
+EMP-040,Ivonne Alonso Villalobos,ivillalobos@gmail.com,2024-09-16,2026-01-31,Ventas-Arequipa,5626,Cesado
+EMP-041,Rolando Estefanía Aguilar,raguilar@gmail.com,2020-08-08,2026-02-04,Finanzas-Arequipa,6834,Cesado
+EMP-042,Estela Barreto Aparicio,eaparicio@gmail.com,2022-10-23,2026-02-09,Atención al Cliente-Lima_Norte,8072,Cesado
+EMP-043,Noelia Granados Leiva,nleiva@gmail.com,2025-09-09,2026-02-13,Ventas-Trujillo,7750,Cesado
+EMP-044,Ernesto Tirado,etirado@gmail.com,2021-02-15,2026-02-17,Atención al Cliente-Lima_Norte,4904,Cesado
+EMP-045,Ing. Mario Guerra,iguerra@gmail.com,2024-01-09,2026-02-20,Legal-Lima_Sur,6216,Cesado
+EMP-046,Elias Cabrera,ecabrera@gmail.com,2020-10-28,2026-02-26,Ventas-Trujillo,6600,Cesado
+EMP-047,Joaquín Piña,jpiña@gmail.com,2023-07-01,2026-03-02,TI-Lima_Norte,7622,Cesado
+EMP-048,Ana Calvillo,acalvillo@gmail.com,2020-07-07,2026-03-05,Atención al Cliente-Lima_Sur,3752,Cesado
+EMP-049,Ivonne Cardona,icardona@gmail.com,2022-02-11,2026-03-08,Atención al Cliente-Lima_Sur,6918,Cesado
+EMP-050,Elias Omar Rangel,erangel@gmail.com,2021-03-11,2026-03-11,Finanzas-Lima_Norte,7406,Cesado
